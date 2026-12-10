@@ -13,6 +13,111 @@
  */
 const features = [
   {
+    name: "Partial Function Application",
+    description:
+      "Use the <code>?</code> and <code>...</code> placeholders in a function call to fix some arguments in advance. The call returns a Closure that accepts the remaining arguments.",
+    keywords: ["functions", "closures"],
+    added: "8.6",
+    deprecated: null,
+    removed: null,
+    resources: [
+      {
+        name: "PHP Release Notes",
+        url: "https://www.php.net/releases/8.6/en.php#partial-function-application",
+      },
+    ],
+  },
+  {
+    name: "Readonly Property Defaults",
+    description:
+      "Instance readonly properties, including those in readonly classes, can now declare a default value.",
+    keywords: ["classes", "properties", "readonly"],
+    added: "8.6",
+    deprecated: null,
+    removed: null,
+    resources: [
+      {
+        name: "PHP Release Notes",
+        url: "https://www.php.net/releases/8.6/en.php#readonly-property-defaults",
+      },
+    ],
+  },
+  {
+    name: "#[\\Override] on Class Constants and Enum Cases",
+    description:
+      "The <code>#[\\Override]</code> attribute can now be applied to class constants and enum cases, not only to methods. PHP checks that the constant overrides a constant from a parent class or interface.",
+    keywords: ["attributes", "classes", "enums", "constants"],
+    added: "8.6",
+    deprecated: null,
+    removed: null,
+    resources: [
+      {
+        name: "PHP Release Notes",
+        url: "https://www.php.net/releases/8.6/en.php",
+      },
+    ],
+  },
+  {
+    name: "Enums with __debugInfo()",
+    description:
+      "Enums can now implement the <code>__debugInfo()</code> magic method to control what <code>var_dump()</code> and <code>print_r()</code> show for them.",
+    keywords: ["enums", "debugging"],
+    added: "8.6",
+    deprecated: null,
+    removed: null,
+    resources: [
+      {
+        name: "PHP Release Notes",
+        url: "https://www.php.net/releases/8.6/en.php",
+      },
+    ],
+  },
+  {
+    name: "Modifiable Objects in Constants",
+    description:
+      "An object stored in a constant can now have its properties modified. The constant still refers to the same object, so only its contents change: <code>Config::DEFAULTS-&gt;timeout = 30;</code>",
+    keywords: ["constants", "objects"],
+    added: "8.6",
+    deprecated: null,
+    removed: null,
+    resources: [
+      {
+        name: "PHP Release Notes",
+        url: "https://www.php.net/releases/8.6/en.php",
+      },
+    ],
+  },
+  {
+    name: "Parameter Doc Comments",
+    description:
+      "Function and method parameters can carry their own doc comment, which is read with <code>ReflectionParameter::getDocComment()</code>.",
+    keywords: ["reflection", "documentation", "parameters"],
+    added: "8.6",
+    deprecated: null,
+    removed: null,
+    resources: [
+      {
+        name: "PHP Release Notes",
+        url: "https://www.php.net/releases/8.6/en.php",
+      },
+    ],
+  },
+  {
+    name: "ReflectionProperty::isReadable() and isWritable()",
+    description:
+      "Two new reflection methods report whether a property can be read or written, for a given scope and object.",
+    keywords: ["reflection", "properties"],
+    added: "8.6",
+    deprecated: null,
+    removed: null,
+    resources: [
+      {
+        name: "PHP Release Notes",
+        url: "https://www.php.net/releases/8.6/en.php",
+      },
+    ],
+  },
+  {
     name: "Pipe Operator: |>",
     description:
       'The pipe operator allows chaining function calls together without dealing with intermediary variables. This enables replacing many "nested calls" with a chain that can be read forwards, rather than inside-out.',

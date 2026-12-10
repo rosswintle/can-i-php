@@ -13,9 +13,118 @@
  */
 const features = [
   {
+    name: "Partial Function Application",
+    description:
+      "Use one or more <code>?</code> placeholders in a function call to keep them open while you fix some arguments on the spot. Such call returns a Closure that accepts only the remaining arguments.",
+    keywords: ["functions", "closures"],
+    added: "8.6",
+    deprecated: null,
+    removed: null,
+    resources: [
+      {
+        name: "PHP Release Notes",
+        url: "https://www.php.net/releases/8.6/en.php#partial-function-application",
+      },
+      {
+        name: "Exakat.io",
+        url: "https://www.exakat.io/partial-function-application-in-php-8-6-use-cases/",
+      }
+    ],
+  },
+  {
+    name: "Readonly Property With Default Values",
+    description:
+      "Instance readonly properties, including those in readonly classes, can now declare a default value. The property is set at instantiation and cannot be changed later.",
+    keywords: ["classes", "properties", "readonly"],
+    added: "8.6",
+    deprecated: null,
+    removed: null,
+    resources: [
+      {
+        name: "PHP Release Notes",
+        url: "https://www.php.net/releases/8.6/en.php#readonly-property-defaults",
+      },
+    ],
+  },
+  {
+    name: "#[\\Override] on Class Constants and Enum Cases",
+    description:
+      "The <code>#[\\Override]</code> attribute may be applied to class constants and enum cases, on top of methods. PHP checks that the constant overrides a constant from a parent class or interface.",
+    keywords: ["attributes", "classes", "enums", "constants"],
+    added: "8.6",
+    deprecated: null,
+    removed: null,
+    resources: [
+      {
+        name: "PHP Release Notes",
+        url: "https://www.php.net/releases/8.6/en.php",
+      },
+    ],
+  },
+  {
+    name: "Enums with __debugInfo()",
+    description:
+      "Enums can now implement the <code>__debugInfo()</code> magic method to control what <code>var_dump()</code> and <code>print_r()</code> show for them.",
+    keywords: ["enums", "debugging"],
+    added: "8.6",
+    deprecated: null,
+    removed: null,
+    resources: [
+      {
+        name: "PHP Release Notes",
+        url: "https://www.php.net/releases/8.6/en.php",
+      },
+    ],
+  },
+  {
+    name: "Modifiable Objects in Constants",
+    description:
+      "An object stored in a constant can now have its properties modified directly. The constant still refers to the same object, but the content of its properties may change: <code>Config::DEFAULTS-&gt;timeout = 30;</code>",
+    keywords: ["constants", "objects"],
+    added: "8.6",
+    deprecated: null,
+    removed: null,
+    resources: [
+      {
+        name: "PHP Release Notes",
+        url: "https://www.php.net/releases/8.6/en.php",
+      },
+    ],
+  },
+  {
+    name: "Parameter Doc Comments In Reflection",
+    description:
+      "Function and method parameters can carry their own doc comment, which is accessible with <code>ReflectionParameter::getDocComment()</code>.",
+    keywords: ["reflection", "documentation", "parameters"],
+    added: "8.6",
+    deprecated: null,
+    removed: null,
+    resources: [
+      {
+        name: "PHP Release Notes",
+        url: "https://www.php.net/releases/8.6/en.php",
+      },
+    ],
+  },
+  {
+    name: "ReflectionProperty::isReadable() and isWritable()",
+    description:
+      "Two new reflection methods report whether a property can be read or written, for a given scope and object.",
+    keywords: ["reflection", "properties"],
+    added: "8.6",
+    deprecated: null,
+    removed: null,
+    resources: [
+      {
+        name: "PHP Release Notes",
+        url: "https://www.php.net/releases/8.6/en.php",
+      },
+    ],
+  },
+  {
     name: "Pipe Operator: |>",
     description:
-      'The pipe operator allows chaining function calls together without dealing with intermediary variables. This enables replacing many "nested calls" with a chain that can be read forwards, rather than inside-out.',
+      'The pipe operator allows chaining function calls together without dealing with intermediary variables. This enables replacing many successive calls as a chain that can be read left to right, rather than inside-out.',
     keywords: ["chaining", "operators"],
     added: "8.5",
     deprecated: null,
@@ -29,14 +138,6 @@ const features = [
       {
         name: "PHP.Watch",
         url: "https://php.watch/versions/8.5/pipe-operator",
-      },
-      {
-        name: "Stitcher.io Blog",
-        url: "https://stitcher.io/blog/pipe-operator-in-php-85",
-      },
-      {
-        name: "Laravel News",
-        url: "https://laravel-news.com/the-pipe-operator-is-coming-to-php-85",
       },
     ],
   },
