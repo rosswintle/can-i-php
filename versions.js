@@ -82,4 +82,10 @@ const versions = [
     deprecatedDate: "2027-12-31",
     eolDate: "2029-12-31",
   },
+  {
+    version: "8.6",
+    releasedDate: "2026-11-19",
+    deprecatedDate: "2028-12-31",
+    eolDate: "2030-12-31",
+  },
 ];
